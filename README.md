@@ -81,6 +81,7 @@ _Support ongoing maintenance and curation via [GitHub Sponsors](https://github.c
 - [GreyNoise API](https://www.greynoise.io/) – Context for IPs on the internet to reduce false positives.
 - [AbuseIPDB API](https://www.abuseipdb.com/) – Report and analyze abusive IP addresses.
 - [OTX API](https://otx.alienvault.com/api) – Access AlienVault's Open Threat Exchange data.
+- [OFAC Sanctioned Crypto Addresses](https://xmrlist.com/tools/aml-check/sanctioned) – OFAC SDN crypto addresses grouped by blockchain and synced daily, with a free address risk check.
 
 ## Communities & Sharing
 
