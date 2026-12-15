@@ -82,6 +82,7 @@ _Support ongoing maintenance and curation via [GitHub Sponsors](https://github.c
 - [AbuseIPDB API](https://www.abuseipdb.com/) – Report and analyze abusive IP addresses.
 - [OTX API](https://otx.alienvault.com/api) – Access AlienVault's Open Threat Exchange data.
 - [OFAC Sanctioned Crypto Addresses](https://xmrlist.com/tools/aml-check/sanctioned) – OFAC SDN crypto addresses grouped by blockchain and synced daily, with a free address risk check.
+- [ATT&CK Groups Enriched](https://github.com/hellocyberlab/attack-groups-enriched) – 182 MITRE ATT&CK groups with attribution, motivation and targeting data in JSON, CSV and STIX 2.1.
 
 ## Communities & Sharing
 
